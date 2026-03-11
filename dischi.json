@@ -1,0 +1,44 @@
+[
+    {
+        "titolo": "Abbey Road",
+        "artista": "The Beatles",
+        "url_cover": "https://upload.wikimedia.org/wikipedia/it/4/48/Abbey_Road_-_The_Beatles.jpg",
+        "anno": 1969,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "Nevermind",
+        "artista": "Nirvana",
+        "url_cover": "https://upload.wikimedia.org/wikipedia/it/0/05/NirvanaNevermindalbumcover.jpg",
+        "anno": 1991,
+        "genere": "Grunge"
+    },
+    {
+        "titolo": "The Dark Side of the Moon",
+        "artista": "Pink Floyd",
+        "url_cover": "https://upload.wikimedia.org/wikipedia/it/b/b0/Pink_Floyd_-_Dark_Side_of_the_Moon.jpg",
+        "anno": 1973,
+        "genere": "Progressive Rock"
+    },
+    {
+        "titolo": "Kind of Blue",
+        "artista": "Miles Davis",
+        "url_cover": "https://upload.wikimedia.org/wikipedia/it/4/44/Miles_Davis_-_Kind_of_Blue.jpg",
+        "anno": 1959,
+        "genere": "Jazz"
+    },
+    {
+        "titolo": "Born to Run",
+        "artista": "Bruce Springsteen",
+        "url_cover": "https://upload.wikimedia.org/wikipedia/it/6/6b/Bruce_Springsteen_-_Born_to_Run.jpg",
+        "anno": 1975,
+        "genere": "Rock"
+    },
+    {
+        "titolo": "prova",
+        "artista": "prova",
+        "url_cover": "https://via.placeholder.com/300x300/007bff/ffffff?text=prova",
+        "anno": 83,
+        "genere": "prova"
+    }
+]
